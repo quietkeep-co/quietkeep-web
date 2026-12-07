@@ -5,7 +5,7 @@
   "answer": "In the first week, set up one place for everything: the diagnosis written exactly, every provider, medications, and insurance details. Request portal access and written authorization at each practice, learn which arriving documents are bills and which are explanations of benefits, and start logging every prior authorization request and outcome.",
   "cluster": "Medical crisis organizing",
   "date": "2026-08-13",
-  "updated": "2026-08-13",
+  "updated": "2026-12-05",
   "readingMinutes": 8,
   "intro": [
     "A serious diagnosis is a medical event for about a day. After that it becomes an administrative one, and nobody warns you about that part.",
@@ -56,7 +56,8 @@
       "paragraphs": [
         "Every appointment should produce the same four things: what was decided, what changed in the medications, what happens next and by when, and what to watch for.",
         "Write questions down in advance, because appointments compress and the question you meant to ask goes missing. Bring someone when you can, so one person listens and the other writes. Ask whether visits can be recorded, since some practices allow it and it removes the memory problem entirely.",
-        "And ask for the after-visit summary before you leave. It exists, it is usually accurate, and it saves reconstructing the visit from memory in the car."
+        "And ask for the after-visit summary before you leave. It exists, it is usually accurate, and it saves reconstructing the visit from memory in the car.",
+        "Once the first weeks pass, <a href=\"/guides/medical-binder\">a medical binder</a> is the system that keeps the directory, the timeline, and the visit notes current for as long as treatment lasts."
       ]
     },
     {

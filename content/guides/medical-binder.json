@@ -1,0 +1,230 @@
+{
+  "slug": "medical-binder",
+  "title": "Medical Binder: How to Organize Records When Treatment Is Ongoing",
+  "description": "A medical binder for appointments and records during ongoing treatment: provider directory, timeline, visit notes, labs index, medication history, and question log.",
+  "answer": "A medical binder is the record you keep yourself when treatment goes on for months or years. It has seven parts: a provider directory; a treatment timeline; visit notes written the same way every time; an index of labs and imaging; a medication list with its change history; a log of insurance authorizations, explanations of benefits, and bills; and a running question log for the next appointment. The binder does not hold everything. It holds the index, the dates, and the notes that let you find everything and say what happened.",
+  "cluster": "Medical crisis organizing",
+  "date": "2026-12-05",
+  "updated": "2026-12-05",
+  "readingMinutes": 14,
+  "intro": [
+    "A medical binder is the record you keep yourself when treatment goes on for months or years. It has seven parts: a provider directory; a treatment timeline; visit notes written the same way every time; an index of labs and imaging; a medication list with its change history; a log of insurance authorizations, explanations of benefits, and bills; and a running question log for the next appointment. The binder does not hold everything. It holds the index, the dates, and the notes that let you find everything and say what happened.",
+    "Two Quietkeep guides already cover the episodes. <a href=\"/guides/first-week-after-a-diagnosis\">The first week after a diagnosis</a> covers the setup when a diagnosis is new: one place for the diagnosis, the providers, the medications, and the insurance details. <a href=\"/guides/hospital-discharge-checklist\">The hospital discharge checklist</a> covers a single hospital stay: what to ask, and what to write down, before you leave the room. This guide is different. It covers what comes after the episodes, the ongoing system for treatment that lasts. If the first week guide builds the first four pages, this guide is how those pages are still accurate in month fourteen.",
+    "The problem it solves is drift. In ongoing treatment, no single office holds the whole picture. One specialist does not see another specialist's notes. Portals do not talk to each other. A medication changes at one visit and the old list keeps circulating. A test is ordered, done, and never mentioned again, and three months later nobody can say whether the result came back. The binder is the one place where your version of the record stays joined up.",
+    "Build it for two readers. The first is you, tired, in a waiting room, being asked when the last scan was. The second is anyone who may have to step in: a spouse, an adult child, a friend who drives you to appointments. Write it so that person can answer basic questions without you.",
+    "The <a href=\"/guides/topics/medical-crisis-organizing\">Medical crisis organizing topic hub</a> collects the related Quietkeep guides in one place."
+  ],
+  "sections": [
+    {
+      "heading": "The provider directory: everyone, in one list",
+      "paragraphs": [
+        "Treatment adds people faster than memory keeps up. Within a few months there can be a primary care doctor, two or three specialists, a surgeon, a therapist, a pharmacy, an infusion center, a lab, an imaging center, and a billing office for each. The directory is the list that keeps them straight.",
+        "For each person or office, record:"
+      ],
+      "bullets": [
+        "Name, and the practice or facility name",
+        "Role, in plain words: what this person treats or handles",
+        "Phone number, and the number for after-hours questions if there is one",
+        "Address or location, for the places you travel to",
+        "The patient portal for that practice, named, without the password",
+        "Who referred you, if anyone did",
+        "Whether the office has your signed release on file, if a family member helps you"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Mark one entry as the coordinator, if there is one. Some care has a person whose job is joining the pieces up, such as a nurse navigator, a case manager, or the primary care office. If nobody holds that role, write that down too. It explains a lot about why the joining-up work lands on you.",
+            "Update the directory when a provider leaves the picture. Do not delete the entry. Move it to a short \"no longer treating\" list at the bottom, with the date care ended. A name from eight months ago still explains old bills, old reports, and who ordered a test that is being asked about now."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The treatment timeline: the story so far, on one page",
+      "paragraphs": [
+        "The timeline is a single page, or a short run of pages, that tells the story of the treatment in date order. It is the page you will hand over most often, because every new provider asks the same question: tell me what has happened so far.",
+        "Keep one line per event:"
+      ],
+      "bullets": [
+        "Date",
+        "What happened: diagnosis, procedure, hospital stay, treatment started or changed, major test",
+        "Who was involved: the provider or facility",
+        "Where the full record lives: which portal, which folder, which report"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Write it in plain words. \"March 2027, second drug started after the first was stopped\" is more useful to a new reader than a line of abbreviations copied from a chart. If a term matters, such as a staging or a subtype, copy that term exactly as it was given to you, because precision matters when you repeat it. The detail lives in the reports. The timeline is the map of the reports.",
+            "Start the timeline with the diagnosis, written exactly as it was given, with the date and the name of the provider who gave it. Then add events as they happen, at the top level only. A routine blood draw does not need a line. A result that changed the plan does.",
+            "When a new provider joins, print or copy this page for the first visit. It saves the appointment from being spent on reconstruction, and it lets the provider correct anything you have wrong while you are both looking at it."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Visit notes: a method that takes five minutes",
+      "paragraphs": [
+        "Ongoing treatment means dozens of appointments, and they blur. The fix is not better memory. It is the same short note, written the same way, after every visit. Five minutes, done in the car or the waiting room before the next thing starts.",
+        "Every visit note needs six lines:"
+      ],
+      "bullets": [
+        "Date, provider, and the reason for the visit",
+        "What was decided, in your own words",
+        "What changed: medications, treatment, schedule, restrictions",
+        "What happens next, and by when",
+        "What to watch for, as it was described to you",
+        "Questions that were not answered, moved to the question log"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Two habits make the notes worth keeping. First, ask for the after-visit summary before you leave, and file it behind your note for that date. The summary is the practice's version. Your note is yours. If the two disagree, keep both and mark the point to ask about. A disagreement left unmarked gets forgotten; a marked one gets settled at the next visit.",
+            "Second, bring someone when you can, so one person listens and the other writes. Appointments compress. Details said once, quickly, are easy to lose. If the practice allows visits to be recorded, ask. Some do, and a recording removes the memory problem entirely. Ask first, every time, because practice varies.",
+            "File visit notes in date order, newest at the back if the binder is paper, so the record reads forward like the timeline. When a hospital stay happens in the middle of ongoing treatment, the discharge papers go in this section too, in date order, with the reconciled medication list pulled out and used to update the medication section below."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Labs and imaging: an index, not a pile",
+      "paragraphs": [
+        "Tests are where ongoing records quietly break. A lab is drawn at one facility, reviewed by a provider in another system, and filed in a portal you check twice a year. Months later, someone asks for the result and the search starts from zero.",
+        "Keep an index instead of a pile. One line per test:"
+      ],
+      "bullets": [
+        "Date the test was done",
+        "What the test was, in the words on the order or report",
+        "Facility or lab that did it",
+        "Provider who ordered it",
+        "Whether the result came back, and the date you saw or were told it",
+        "What you were told the result showed, in one plain line",
+        "Where the full report lives"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "The index records what you were told. It does not interpret results, and it should not try. If a line in a report worries you, that is a question for the ordering provider, and it belongs in the question log with the date of the report next to it. The index's job is narrower: to prove the test happened, to say whether the result arrived, and to point at the full report.",
+            "Keep a short \"still waiting\" list at the top of this section. Every test with no result yet goes on it, with the date it was done and the date you plan to ask. When the result arrives, move the line to the main index. A pending result that lives only in your head gets forgotten exactly when treatment gets busy. National Cancer Institute guidance on managing medical information makes the same point in its own list: keep copies of treatment plans and results, and record tests and procedures with their dates and results, from the start of treatment onward.",
+            "Ask for copies. Reports, imaging discs, and pathology reports can usually be requested from the facility that produced them. Note in the index what you actually hold, and what you have only seen in a portal. Those are different things on the day a new provider needs the file itself."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Medication history: the current list, plus every change",
+      "paragraphs": [
+        "In a short illness, a medication list is a list. In ongoing treatment, it is a history. Drugs start, stop, swap, and change dose. Side effects get weighed at one visit and acted on three visits later. A list that only shows today cannot explain how today happened.",
+        "Keep two pages. The first is the current list, built from the bottles:"
+      ],
+      "bullets": [
+        "Name, as printed on the label",
+        "Dose and schedule",
+        "What it is for, in plain words",
+        "Who prescribed it",
+        "When it started, or when the dose last changed",
+        "The pharmacy that fills it"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Include medicines taken only when needed, and vitamins, supplements, inhalers, drops, patches, and creams used often. A clinician reviewing the list needs all of it, not only the prescription items.",
+            "The second page is the change log. One line per change:"
+          ]
+        },
+        {
+          "bullets": [
+            "Date of the change",
+            "The medicine, and what changed: started, stopped, dose raised, dose lowered, swapped",
+            "Who ordered the change",
+            "The reason, in the plain words you were given, if a reason was given"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Never edit the current list without a line in the change log. When a bottle and a list disagree, do not settle it yourself. Call the pharmacy or the prescribing office and ask which is right, then date the corrected list. Bring both pages to appointments and ask the clinician or pharmacist to check them against the chart. After any hospital stay, rebuild the current list from the discharge papers, log every difference in the change log, and put the old list at the back with the date it stopped being current. Two lists that both claim to be current is the one failure this section exists to prevent.",
+            "A notes line for symptoms belongs with this section, kept in your own words: what you noticed, when it started, and where it sits in the treatment cycle if there is one. Write what you notice, not what you think it means. That record, dated, is what lets a provider judge a pattern instead of a single visit's snapshot."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Insurance authorizations, explanations of benefits, and bills",
+      "paragraphs": [
+        "Ongoing treatment generates a second record, made of paper from insurers and billing offices. It needs its own log, because it runs on deadlines.",
+        "Keep an authorization log. One line per request:"
+      ],
+      "bullets": [
+        "What was requested: the test, drug, procedure, or referral",
+        "Who submitted it, and the date",
+        "The reference or authorization number, once there is one",
+        "Status: pending, approved, denied",
+        "The date the approval is good through, if it has one",
+        "If denied: the reason given, and the appeal deadline"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Ask at the time anything is ordered: does this need prior authorization, who submits it, and when will we know. An approval that expires before a rescheduled appointment is a common and avoidable surprise. The log is how you see it coming.",
+            "Keep explanations of benefits and bills together, filed by date of service, not by the date they arrive. They arrive out of order and often months apart. An explanation of benefits comes from the insurer and is not a bill. A bill comes from the provider and should match an explanation of benefits for the same date of service. When the two disagree, call before paying, and log the call: who you spoke with, what they said, and any reference number they gave you. A running total of what you have actually paid, separate from what was billed, keeps the picture honest. So does a small log of the other costs no statement shows: mileage, parking, lodging, and time off work, if you ever need the full cost of treatment in one number.",
+            "Ask each insurer or hospital billing office what help exists if costs are a problem. Hospitals have financial assistance policies, and billing offices can explain payment options. None of that is this guide's subject, but the binder should hold the name and number of anyone who helped, with the date, so the next call does not start from zero."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The question log: never rely on remembering to ask",
+      "paragraphs": [
+        "Questions occur at 11 p.m., in the shower, and in the car park after an appointment. They are gone by the next appointment unless they are written down when they occur. The question log is a single running list, kept where you will see it daily.",
+        "Write each question with two tags: who it is for, and whether it can wait for the next visit or needs a call or a portal message before then. Before each appointment, pick the top three for that provider and move them to the top of the page. In the visit, check each one off and write the answer in your own words, with the date. An unanswered question stays on the log. It does not get deleted for being old. Old unanswered questions are usually the important ones.",
+        "The Agency for Healthcare Research and Quality publishes a free Question Builder tool for exactly this job: building a list of questions for a medical appointment, by type of visit. Whether you use a tool like that or a plain page, the method is the same. The list lives outside your memory, it travels to the appointment, and the answers get written down while they are still fresh."
+      ]
+    },
+    {
+      "heading": "Paper, printable, or a private file: an honest comparison",
+      "paragraphs": [
+        "The format matters less than the habit, but each format fails in its own way.",
+        "A <b>paper binder</b> works in any waiting room, needs no battery or login, and is easy to hand to the person driving you. Its weaknesses grow with time. Ongoing treatment makes paper fast, and a binder that is carried to three offices gets worn, heavy, and hard to copy when a new provider needs the timeline page.",
+        "<b>Printable pages</b> let you replace one section at a time and print a clean timeline or medication list for a visit. The weakness is drift: printed pages in different folders stop matching each other, and nobody knows which medication list is the current one.",
+        "A <b>single file on your own device</b> is easier to update after every visit, easier to back up, and able to total the money figures for you. Its weakness is access on the day: a device can be flat, locked, or at home. Whatever format you choose, print the timeline and the current medication list for each appointment. Paper still wins the first five minutes of a visit.",
+        "The Medical Crisis Companion is Quietkeep's version of the third option. It is described in the callout at the end of this guide. Judge any format, including that one, by one test: after a tiring appointment, will you actually spend the five minutes updating it?"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How is a medical binder different from the patient portal?",
+      "a": "A portal belongs to one practice or health system and holds that system's records. Ongoing treatment usually involves several systems whose portals do not talk to each other. The binder is yours. It is the index across all of them: the directory, the timeline, and the notes that say which portal holds what. The portal is a source. The binder is the map of the sources."
+    },
+    {
+      "q": "What should not go in a medical binder?",
+      "a": "Passwords and PINs, for portals or anything else. Write the name of each portal and where your login details are kept, never the details themselves. Be careful with full insurance member numbers and full account numbers in a binder that travels to appointments and gets handed to other people. The plan name, the number on the back of the card, and the last four digits will start almost any call. Original documents belong in a safe place at home; the binder holds copies and locations."
+    },
+    {
+      "q": "I am months into treatment and the pile is already big. Where do I start?",
+      "a": "Do not backfill everything. Start the system from today. Build the provider directory from your phone contacts and appointment cards. Write the timeline from memory, then fix its dates against portal records as you use it. Build the current medication list from the bottles. Then run the system forward: one visit note per appointment, one index line per test, one log line per authorization. Pull an old record into the index only when a visit actually needs it. A system that starts today and stays current beats a perfect archive that takes a month to build and is never touched again."
+    },
+    {
+      "q": "Who else should be able to use this binder?",
+      "a": "Whoever would step in if you could not manage the paperwork for a few weeks. Show that person where the binder lives and how the sections work while things are calm. Share by need: a driver may need the directory and the appointment pages; a family member handling bills needs the insurance section; nobody needs the whole binder by default. If someone else needs access to your medical information itself, ask each practice what release or authorization it requires. Being a spouse or an adult child is not by itself enough, and the setup is easier done early than at the moment it is needed."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Personal Health Records",
+      "publisher": "MedlinePlus, U.S. National Library of Medicine",
+      "url": "https://medlineplus.gov/personalhealthrecords.html"
+    },
+    {
+      "label": "Managing Cancer Costs and Medical Information",
+      "publisher": "National Cancer Institute",
+      "url": "https://www.cancer.gov/about-cancer/managing-care/track-care-costs"
+    },
+    {
+      "label": "QuestionBuilder App",
+      "publisher": "Agency for Healthcare Research and Quality",
+      "url": "https://www.ahrq.gov/questions/question-builder/index.html"
+    }
+  ],
+  "productSlug": "medical-crisis-companion",
+  "productPitch": "The Medical Crisis Companion holds this system in one private file: 37 guided tasks across Get Oriented, Before Treatment Starts, Track Care as It Happens, Medications & Symptoms, Money as It Arrives, and Before Each Visit, a care team directory, an appointment and treatment tracker, a medication register that records the date each medicine started or last changed, a test result log, a records tab for which reports you hold and which you have asked for, an approvals and referrals tab with reference numbers, a claim and explanation of benefits tracker, a calls log, and a running list of questions for the doctor, checked off as they are answered. Two one-click printables produce a Visit Summary for your next appointment and a separate Money & Coverage Summary for a billing call. It runs entirely on your own device, saves automatically, and includes backup and restore. Use the backup: entries are saved on your device, so a backup file is what protects the work."
+}

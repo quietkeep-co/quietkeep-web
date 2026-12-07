@@ -5,7 +5,7 @@
   "answer": "Before leaving the hospital, ask for the case manager by title and get a direct number, ask the pharmacist to reconcile the home and hospital medication lists, confirm what equipment and home health is arranged and which vendor delivers it, book the follow-up appointment yourself, and write down who said what.",
   "cluster": "Medical crisis organizing",
   "date": "2026-08-13",
-  "updated": "2026-08-13",
+  "updated": "2026-12-05",
   "readingMinutes": 8,
   "intro": [
     "Discharge takes about fifteen minutes. Someone comes in with a folder, talks through a few pages, asks if you have any questions, and then a volunteer arrives with a wheelchair. The hospital has done its job. The paperwork is thorough and mostly accurate. And then you're in the parking lot, responsible for the next month.",
@@ -70,7 +70,8 @@
       "paragraphs": [
         "Once you're in the parking lot, the hospital turns into a phone tree. Before you leave, capture the names and titles of everyone you spoke with, the case manager's direct number, what was decided in your own words, what you were told to watch for, every vendor and agency involved, and the follow-up appointments with dates.",
         "You aren't being difficult. You're the only person who will be in the room for every part of this. The staff changes shift. You don't.",
-        "If you're <a href=\"/guides/caring-for-aging-parent-first-30-days\">doing this for an aging parent</a> or a spouse, two things come up fast. You'll be asked <a href=\"/guides/first-week-after-a-diagnosis\">whether you're authorized to receive information</a>, and whether anyone holds a healthcare power of attorney. If those documents exist, know where they are. If they don't, this is the moment families discover it — and it's the one moment they can't be created."
+        "If you're <a href=\"/guides/caring-for-aging-parent-first-30-days\">doing this for an aging parent</a> or a spouse, two things come up fast. You'll be asked <a href=\"/guides/first-week-after-a-diagnosis\">whether you're authorized to receive information</a>, and whether anyone holds a healthcare power of attorney. If those documents exist, know where they are. If they don't, this is the moment families discover it — and it's the one moment they can't be created.",
+        "When treatment continues after this stay, <a href=\"/guides/medical-binder\">how to organize a medical binder for ongoing treatment</a> shows where the discharge papers, the reconciled medication list, and the follow-up pages live from then on."
       ]
     }
   ],
