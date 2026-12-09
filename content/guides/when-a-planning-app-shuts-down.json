@@ -1,7 +1,7 @@
 {
   "slug": "when-a-planning-app-shuts-down",
-  "title": "When a Planning App Shuts Down: What Happens to Everything You Put In It",
-  "description": "Planning services get acquired, merged, and retired — it happens routinely. Here is what those transitions actually look like from a user's side, and how to keep a usable copy of your own information regardless of what any vendor does.",
+  "title": "When a Planning App Shuts Down: What Happens to Your Data (Lantern, Cake, and Others)",
+  "description": "Lantern was decommissioned and Cake closed consumer accounts. What happens to the information you stored when a planning app shuts down, what exports well, and how to keep a copy that stays yours.",
   "answer": "When a planning service is acquired or closed, the account usually goes away on a date the company sets, and any notice arrives by email to whatever address is on file. What survives is only what you already downloaded: your document files, exported lists, and printed pages held on your own device.",
   "cluster": "Digital estate planning",
   "date": "2026-08-21",
@@ -9,7 +9,7 @@
   "readingMinutes": 8,
   "intro": [
     "The information people put into an end-of-life, estate, or caregiving planning service is a particular kind of information. It is account lists assembled over several evenings. Medical history typed out from the actual pill bottles. Wishes worded carefully, once, because wording them at all was hard. Scans of documents that live in a drawer somewhere and took an afternoon to find. It is not information that is easy to reconstruct, and for most people it exists in exactly one place — on a company's servers.",
-    "Companies get acquired. Products get retired. Teams get folded into a parent company with a different business model, and the consumer app that brought them there stops making sense. None of that is unusual or improper; it is the ordinary lifecycle of a software business. The only question that matters for you is a narrower one: does your copy of your own information depend on that lifecycle. This guide describes what these transitions typically look like from the outside, what a few recent ones actually looked like, and how to hold a copy that does not need anyone's permission to keep existing. It is organizational, not legal advice."
+    "Companies get acquired. Products get retired. Teams get folded into a parent company with a different business model, and the consumer app that brought them there stops making sense. None of that is unusual or improper; it is the ordinary lifecycle of a software business. The only question that matters for you is a narrower one: does your copy of your own information depend on that lifecycle. This guide describes what these transitions typically look like from the outside, what a few recent ones actually looked like, and how to hold a copy that does not need anyone's permission to keep existing. It is organizational, not legal advice. Keeping the copy on your own device is the design behind the <a href=\"/digital-legacy-planner\">Digital Legacy Planner</a>: a single file that runs locally, so the record does not depend on any company's product plans."
   ],
   "sections": [
     {

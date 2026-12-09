@@ -9,7 +9,7 @@
   "readingMinutes": 8,
   "intro": [
     "Fertility treatment produces a surprising amount of paperwork for something so private. Medication names and doses that change between cycles. Monitoring appointments at seven in the morning. Follicle counts, lining measurements, lab values, a retrieval date, an embryo report, a transfer date. Questions you thought of at midnight and forgot by the time you were in the room. Most people start tracking it somewhere within the first month, because no one can hold it in their head.",
-    "Where that tracking lives turns out to matter. The obvious place is an app, and the apps are genuinely good at the tracking part. What is less obvious is that a consumer fertility app sits outside most of the privacy law people assume protects it, and that two of the best-known ones have already been penalized by the Federal Trade Commission for sending what users typed to third parties."
+    "Where that tracking lives turns out to matter. The obvious place is an app, and the apps are genuinely good at the tracking part. What is less obvious is that a consumer fertility app sits outside most of the privacy law people assume protects it, and that two of the best-known ones have already been penalized by the Federal Trade Commission for sending what users typed to third parties. That is the reasoning behind the <a href=\"/family-building-companion\">Family Building Companion</a>: one offline file that holds the cycle log, the medication changes, the costs, and the questions, on your own device, with nothing to sign into and nowhere for the data to go."
   ],
   "sections": [
     {
