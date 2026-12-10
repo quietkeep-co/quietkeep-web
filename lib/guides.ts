@@ -231,7 +231,7 @@ export function clusterSlug(cluster: string): string {
 // Copy for the hub pages. A cluster missing an entry still gets a page — it
 // falls back to a generated line rather than breaking the build, the same
 // warn-and-continue posture used for product categories.
-const CLUSTER_META: Record<string, { blurb: string }> = {
+const CLUSTER_META: Record<string, { blurb: string; intro?: string[] }> = {
   "Estate settlement": {
     blurb:
       "What to do after someone dies, in the order it actually happens. Written for the person holding the folder, usually with no warning and no training.",
@@ -243,6 +243,12 @@ const CLUSTER_META: Record<string, { blurb: string }> = {
   "Digital estate planning": {
     blurb:
       "Email, photos, subscriptions, and the accounts protected by a phone nobody else can unlock. What happens to them, and what to set up now.",
+    intro: [
+      "Most estate plans stop at the house, the bank accounts, and the will. They say little about the rest of a life, which now sits behind a phone and a list of passwords: email, photos, cloud files, subscriptions that bill every month, and accounts a family cannot get into without the device that receives the sign-in codes. Digital estate planning is the work of writing that part down too, while you are still the person who knows where everything is.",
+      "This topic is for anyone who has thought about what a spouse, an adult child, or an executor would face if they had to sort out an online life from the outside. The answer, for most households, is a locked door at every step. The email account that receives every password reset is itself behind a password. The photo library is in a cloud account. Bills, statements, and tax records arrive by email and nowhere else. None of this needs a crisis to become a problem. It only needs the one person who knows the way in to be unavailable.",
+      "The guides here fit together in a simple order. Start with the checklist, which maps every account, device, and subscription you have, then asks you to decide, one by one, what should happen to each: pass it on, close it, let it lapse, or leave the choice to your family. Next, set up the official handoffs that Apple, Google, and Facebook already offer. A legacy contact named in advance, through each company's own settings, gives a person you trust a way in that does not depend on sharing passwords, which go out of date and were never meant to be passed around. Last, read the guide on what happens when a planning app shuts down. Services close, get sold, and change hands, as Lantern and Cake did. That guide covers what you can get out of a service, what tends to be lost, and why the copy that counts should be a folder on a computer you own.",
+      "You do not need to do all of this in one sitting, and you do not need to record any password to do it well. Record that an account exists, what it is for, and where your own written instructions for it are kept. That map, kept somewhere your family can find, turns a week of guessing into a set of clear next steps.",
+    ],
   },
   "Funeral planning": {
     blurb:
@@ -251,6 +257,12 @@ const CLUSTER_META: Record<string, { blurb: string }> = {
   Caregiving: {
     blurb:
       "Caring for a parent rarely starts with a decision. These are the medical lists, the money questions, and the family conversations, in a sensible order.",
+    intro: [
+      "Caregiving for a parent seldom begins with a clear start. More often it begins with a fall, a diagnosis, a hospital stay, or a call from a neighbor who noticed something was wrong. Within a few weeks, a son or daughter who used to visit on Sundays is keeping track of medicines, sitting in on doctor visits, and answering calls from the pharmacy. No one hands over a job description, and the work arrives in no useful order.",
+      "This topic is for that person, and for the brothers, sisters, and other family members who want to help but do not yet know what needs doing. It is also for people who can see this season coming. A parent is slowing down, managing the house is getting harder, and the family would rather set a few things in order now than sort them out after a crisis. The questions are the same either way. What medicines are taken, and when? Who are the doctors? What accounts pay the bills, and who is allowed to deal with them? Is the house still safe to live in, with its stairs and its bathroom as they are?",
+      "The guide on this page works through the first 30 days in the order that tends to matter most. Week one is medical: one written list of medicines, conditions, doctors, and allergies that any family member could pick up and use. Week two is access and money, done with your parent in the room where you can: the accounts, the bills, and the papers that may not exist yet, such as a power of attorney or a health care directive. Those papers can only be signed while your parent still has the ability to sign them, which is why they cannot wait for a calmer month. Week three is the house, looked at with fresh eyes for the places where falls happen. Week four is the people: who does what, who needs a break, and what gets said out loud before tiredness turns into a family argument.",
+      "Start where you are. If the first month is already behind you, the same lists still help, because the next person to step in, whether that is a sibling, a paid caregiver, or staff in an emergency room, will need them just as much. The aim is not a perfect system. It is a written record that does not live only in one person's memory, so care does not fall apart when that person is sick, at work, or simply asleep.",
+    ],
   },
   "Medical crisis organizing": {
     blurb:
@@ -282,6 +294,7 @@ export type ClusterHub = {
   cluster: string;
   slug: string;
   blurb: string;
+  intro?: string[];
   category: Category | undefined;
   guides: Guide[];
 };
@@ -292,7 +305,8 @@ function hubFor(cluster: string, items: Guide[]): ClusterHub {
     slug: clusterSlug(cluster),
     blurb:
       CLUSTER_META[cluster]?.blurb ??
-      `Guides on ${cluster.toLowerCase()}, written plainly and kept practical.`,
+      `Guides on ${cluster.toLowerCase()}, written in plain language and kept practical.`,
+    intro: CLUSTER_META[cluster]?.intro,
     category: getProduct(items[0]?.productSlug ?? "")?.category,
     guides: items,
   };

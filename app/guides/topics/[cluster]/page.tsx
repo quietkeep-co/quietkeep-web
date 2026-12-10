@@ -137,6 +137,15 @@ export default function ClusterHubPage({ params }: { params: { cluster: string }
               </>
             )}
           </p>
+          {hub.intro && hub.intro.length > 0 && (
+            <div className="mt-8 space-y-5">
+              {hub.intro.map((paragraph, i) => (
+                <p key={i} className="text-[17px] leading-relaxed text-ink-soft">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+          )}
         </div>
       </header>
 
