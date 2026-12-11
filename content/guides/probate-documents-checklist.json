@@ -1,0 +1,331 @@
+{
+  "slug": "probate-documents-checklist",
+  "title": "Probate Paperwork: The Documents Courts, Banks, and Insurers Will Ask For",
+  "description": "Probate paperwork, document by document: the will, death certificates, court papers, inventory, appraisals, creditor records, and tax files to gather.",
+  "answer": "Probate runs on paper. Courts, banks, and insurers each ask for proof, and the same small set of documents answers most of the asking: the original will and any codicils; certified copies of the death certificate; the court papers that open the case and the letters testamentary or letters of administration the court issues; the asset inventory and the statements, deeds, and titles behind it; appraisals; the creditor notice records and claims; and the tax documents, from the final personal return to the estate's own return and tax number. This guide is a checklist of those documents only: what each one is, where the original usually lives, and what form each institution accepts.",
+  "cluster": "Estate settlement",
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "readingMinutes": 18,
+  "intro": [
+    "It is not a timeline. If you need the order to do the work in, <a href=\"/guides/executors-first-30-days\">the executor's first 30 days</a> lays out the first month week by week. This page is the companion to that one: the papers each week depends on, gathered in one place so you can check what you have, what you are waiting for, and what you still need to find.",
+    "One warning belongs at the top. Probate is state law. Courts differ, sometimes county by county, in the forms they use, the names they give them, and what they accept. Nothing in this guide can tell you your court's exact requirements. What it can do is make sure you arrive at the court, the bank, or the insurer holding the right kind of document, so the answer you get is about your case and not about a missing page."
+  ],
+  "sections": [
+    {
+      "heading": "Read this first: three words that decide whether a document counts",
+      "paragraphs": [
+        "Institutions do not ask for \"the document.\" They ask for a specific form of it, and the three forms are not interchangeable."
+      ],
+      "bullets": [
+        "<b>The original</b> is the signed, physical document itself. Courts usually want the original will, not a copy of it, because the court's job starts with deciding whether that piece of paper is the real one.",
+        "<b>A certified copy</b> is a copy an official office has stamped or sealed as true. Death certificates are the main example. Most institutions that ask for one keep it, so one certified copy rarely serves twice.",
+        "<b>A plain copy</b> is a photocopy or a scan you made yourself. Some institutions accept one for low-risk jobs, such as cancelling a subscription. For money, property, and claims, expect to be asked for more."
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Every section below names which form is usually wanted. \"Usually\" is doing real work in that sentence. Ask each institution which form it needs before you mail the only original of anything anywhere. Originals should travel by a trackable method, and you should keep a scan of everything you send."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The will and any codicils",
+      "paragraphs": [
+        "The will is the first document the court wants, and it wants the original.",
+        "A codicil is a later amendment to a will, signed the same way the will was. If one exists, it is part of the will for the court's purposes. A will without its codicil, or a codicil without the will it amends, tells an incomplete story, and the court may follow the wrong one. Look for both, and file both.",
+        "Where originals usually live:"
+      ],
+      "bullets": [
+        "The office of the attorney who drafted the will, which sometimes keeps the original or a copy and can say which",
+        "A home safe or a locked drawer with other legal papers",
+        "A safe deposit box at the bank",
+        "Filed with the court in advance, in the states and counties that allow a person to deposit a will during their lifetime",
+        "With the person named as executor, or with a spouse or adult child who was given a copy"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "If you find only a copy, do not assume it is useless and do not assume it is enough. Courts generally work from the original, and a missing original raises a question the court has to settle: was the will lost, or was it revoked? That question is state-specific and fact-specific. Tell the court or the estate attorney exactly what you found, where, and what you have done to look for the original. A separate Quietkeep guide covers the search itself as part of the first week's work.",
+            "Practical handling rules for the original will:"
+          ],
+          "bullets": [
+            "Do not remove staples, unfold creases permanently, or write on it. Courts can treat a will that looks tampered with as a problem to investigate.",
+            "Make a clear scan or photocopy for your own working file, and work from the copy.",
+            "Note who gave you the original, when, and where it had been kept. The court may ask how it came to you.",
+            "If you find a second, older will, keep it and tell the attorney. A later will usually replaces an earlier one, but that is the court's call to make, not yours to make by throwing the older one away."
+          ]
+        },
+        {
+          "paragraphs": [
+            "If there is no will at all, say so plainly. The case still opens. The court follows the state's rules for who inherits and who can serve, and the papers it issues carry a different name, covered in the court papers section below."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Death certificates: certified copies, and how many",
+      "paragraphs": [
+        "The death certificate is the document every other process asks for. The court may want one to open the case. Banks, insurers, pension administrators, and government agencies want their own. USAGov puts it plainly: you will need a certified copy for tasks such as notifying Social Security and other government agencies, closing or transferring bank accounts and credit cards, and claiming life insurance or a pension, while a photocopy may be enough for simpler jobs such as cancelling a subscription.",
+        "Order certified copies, and order more than feels necessary. Ten to fifteen is a common starting point for an ordinary estate, and estates with several accounts, more than one property, or a business usually need more, because most institutions keep the copy you send rather than returning it. A full guide on the arithmetic, including which version to order, is here: <a href=\"/guides/how-many-death-certificates-do-i-need\">how many death certificates do I need</a>.",
+        "Two details from that guide matter for this checklist:"
+      ],
+      "bullets": [
+        "<b>Two versions exist in many states:</b> one that shows the cause of death and one that does not. Insurers and pension administrators evaluating a claim generally want the version with the cause of death. Banks and routine closures usually do not need it.",
+        "<b>Certified copies are restricted records in most states.</b> Typically an immediate family member, the executor or personal representative, or someone with a documented legal interest can order them, and you will be asked to prove which one you are. USAGov directs families to the vital records office of the state where the death occurred for how to order, how fast, and what each copy costs."
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Keep the certified copies together in one envelope, and log every one that leaves: the date, the institution, what it was for, and how you sent it. That log is part of this checklist, not an extra. When an institution says six weeks later that nothing arrived, the log is what turns an argument into a resend."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The court papers: petition, order, and letters",
+      "paragraphs": [
+        "Three groups of papers come out of the court process. The first group is what you file. The second is what the court signs. The third is what you carry around for the rest of the estate.",
+        "<b>What you file to open the case.</b> The opening filing is usually called a petition: a form asking the court to admit the will to probate and appoint the person who will act for the estate. Courts supply their own forms, and the exact set varies. To see how specific one court gets, the Alaska Court System's self-help page for formal probate lists what that state asks a filer to gather and prepare: a certified copy of the death certificate, the original will if there is one, a request to start probate and appoint a personal representative, a proposed order for the court to sign, an acceptance of duties with the letters, proof of a bond or a signed waiver of the bond requirement, and the filing fee. Your state will have its own list, with its own form names and numbers. The pattern, though, is the same everywhere: proof of death, the original will, a request, and a fee.",
+        "Alongside the petition, expect to give the court:"
+      ],
+      "bullets": [
+        "A list of heirs and of the people named in the will, with addresses, so the court can see that everyone entitled to notice gets it",
+        "An estimate of the estate's value, which some courts use to set the filing fee or decide about a bond",
+        "Your own identification and contact information as the person asking to serve"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "<b>What the court signs.</b> If the court is satisfied, it issues an order admitting the will (or, with no will, opening administration) and appointing the executor or administrator. Keep the signed order with the case papers. It is rarely what a bank asks to see day to day, but it is the document the letters rest on.",
+            "<b>The letters.</b> The court then issues the document you will use most: letters testamentary when there is a will, letters of administration when there is not. The Internal Revenue Service describes them as the probate court's document authorizing the estate's legal representative to act on behalf of the person who died, and notes that you need them to handle tax and other matters. Banks and brokerages treat the letters the same way. The letters are your proof that you, and not any other relative who walks in, are the person allowed to act.",
+            "Handling notes for the letters:"
+          ],
+          "bullets": [
+            "Ask the court for several certified copies of the letters. Institutions often want to keep a copy, or to see a recently certified one.",
+            "Some institutions only accept letters certified within a set period. That period is their policy, not a national rule. If a bank refuses your letters as stale, the fix is usually a freshly certified copy from the court clerk, not a new case.",
+            "The letters have limits. They prove authority over estate assets. They do not make you personally liable for the estate's debts, and they do not let you distribute property before the process allows it."
+          ]
+        },
+        {
+          "paragraphs": [
+            "If the estate qualifies for a shorter process, the papers look different. Small estates, estates made of assets with named beneficiaries, and estates held in a trust may avoid some or all of this. Which track an estate is on is a state-law question, and it is the question the executor's first 30 days guide tells you to answer in week two, with an estate attorney if needed."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Asset inventory documents: the statements, deeds, and titles behind the list",
+      "paragraphs": [
+        "Most probate courts require an inventory: a list of what the estate owns, with values. The IRS puts the duty plainly in its guide for estate administrators: your first responsibility to the probate court is to provide an accounting of the assets and debts of the person who died, and to have all assets appraised to determine their value. The inventory you file is built out of source documents. Gather the paper behind each line, not just the line.",
+        "For financial accounts:"
+      ],
+      "bullets": [
+        "The most recent bank and credit union statements for every account, and the statement covering the date of death when you can get it",
+        "Brokerage and retirement account statements",
+        "Any paperwork naming a beneficiary on an account, because accounts with a named beneficiary often pass outside probate, and the inventory should show that you checked"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "For property:"
+          ],
+          "bullets": [
+            "The deed for each parcel of real estate, or the recorded copy from the county",
+            "Mortgage statements showing the balance still owed",
+            "Vehicle titles and registrations",
+            "Titles or registrations for boats, trailers, and similar titled property, where your state titles them"
+          ]
+        },
+        {
+          "paragraphs": [
+            "For the rest:"
+          ],
+          "bullets": [
+            "Business records, if the person owned a business or a share of one: formation papers, ownership records, and recent financial statements",
+            "Safe deposit box contents, listed when the box is opened. Box access rules vary by state and by bank, so ask the bank what it requires before assuming anyone can open it",
+            "Personal property worth listing individually, such as jewelry, collections, or equipment, with photographs where they help identify an item"
+          ]
+        },
+        {
+          "paragraphs": [
+            "Keep two piles distinct. Assets in the person's name alone are usually the probate assets the inventory covers. Jointly owned assets, trust assets, and accounts with named beneficiaries often pass by their own rules. Listing something on your working inventory does not decide which pile it belongs in. It records that the asset exists and that the question was asked. Sorting the piles is legal work, and it is exactly the sort of thing a short consultation with an estate attorney is for.",
+            "Date-of-death values matter. Statements near the date of death, and the appraisals in the next section, are how those values get proved. A statement from a year earlier invites questions you cannot answer later."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Appraisals and valuations",
+      "paragraphs": [
+        "An inventory needs values, and for anything beyond a bank balance, a value needs a source. That source is an appraisal or a written valuation, and the document itself becomes part of the estate's papers.",
+        "What usually gets appraised:"
+      ],
+      "bullets": [
+        "Real estate, by a licensed appraiser or, for a first estimate, a broker's written valuation. Which one your court or the tax filings require depends on the estate, so ask before paying for either.",
+        "Vehicles, where a dated valuation from a recognised pricing source or a dealer letter may be enough for ordinary cars",
+        "Business interests, which usually need a professional valuation because there is no statement to read a number off",
+        "Valuable personal property: jewelry, art, collections, and anything an insurer scheduled separately while the person was alive"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Each appraisal in the file should show the property, the value, the date the value speaks to, and who produced it. The date is not a detail. Estate values are usually reported as of the date of death, and a valuation dated months later, with no explanation, is a document that argues with the inventory it is meant to support.",
+            "Keep appraisals with the inventory, not with the property's other papers. When the court, the accountant, or a beneficiary asks \"where did this number come from,\" the answer should be one folder, every time."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Creditor notice records and claims",
+      "paragraphs": [
+        "Creditors get documents too, and so do you. This section is about the paper that proves the notice happened and the claims were handled, not about which debts to pay. The account-by-account side of debts sits in the companion accounts guide.",
+        "In many states, opening probate starts a window in which creditors must present their claims, and the executor has to notify creditors in the way the state requires. How notice is given, how long the window runs, and what happens to a late claim are all set by state law, and they genuinely differ. Do not take a deadline from a website, this one included. Take it from your court or your attorney, and write it on the calendar the day you learn it.",
+        "The records to keep:"
+      ],
+      "bullets": [
+        "A copy of any notice to creditors exactly as it was sent or published, with the date",
+        "Proof it went out: the newspaper's affidavit of publication if notice was published, or certificates of mailing if known creditors were written to directly",
+        "A list of the creditors you notified directly, with addresses and dates",
+        "Every claim that comes in, kept whole, with the envelope or the date it arrived",
+        "Your response to each claim, allowed or disputed, with the date and the reason",
+        "Receipts or releases for claims the estate paid"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Direct notice matters as well as published notice. The bills and statements you gathered for the inventory name most of the likely creditors already. A claim that arrives from a creditor nobody notified is a harder conversation than one that arrives on time through the front door.",
+            "Keep the claims file until the estate closes, and after. If a beneficiary or a creditor questions a payment later, this file is the record that the estate followed the process the state set."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Tax documents: the final return, the estate return, and the estate's tax number",
+      "paragraphs": [
+        "Taxes generate the last document set, and the IRS page for estate administrators is the clearest map of it. The tax return for the person who died and the tax return for the estate are separate jobs, with separate documents.",
+        "Gather first:"
+      ],
+      "bullets": [
+        "The person's most recent filed tax return, and ideally the two before it. Past returns tell the preparer what income sources existed and what to look for this year.",
+        "Income documents for the year of death: Forms W-2 and 1099, Social Security and pension statements, and bank interest records, as they arrive in the mail in the months after the death",
+        "Records of income the estate itself receives after the death: rent, interest, and dividends on estate assets"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "The filings these documents feed, per the IRS:"
+          ],
+          "bullets": [
+            "<b>The final personal return.</b> File income tax returns for the person who died on Form 1040 or 1040-SR, for the year of death and for any earlier year that was never filed, if their income was above the filing requirement.",
+            "<b>The estate's tax number.</b> An estate that needs to file gets its own tax identification number, an employer identification number (EIN). You apply for the estate's EIN, and the number goes on the estate's filings and usually on the estate bank account.",
+            "<b>The estate income tax return.</b> File the estate's income on Form 1041. The IRS states that an estate must file if its assets generate more than $600 in annual income, and that income such as interest, dividends, or rent that was the person's income while alive becomes the estate's income after death.",
+            "<b>The estate tax return.</b> Form 706 is the federal estate tax return. The IRS describes estate tax as a tax on the transfer of assets to heirs and beneficiaries, and says it generally applies only to large estates. Most estates never file one. Whether yours must is a question for the estate's accountant or attorney, not for a checklist."
+          ]
+        },
+        {
+          "paragraphs": [
+            "Keep copies of everything filed, with proof of filing, in the tax section of the estate file. Tax questions about an estate can arrive years after it closes, and the person they arrive for is you."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Originals, certified copies, and plain copies: what each institution usually accepts",
+      "paragraphs": [
+        "The pattern across this whole checklist, in one table. Every row has exceptions, and the institution's own answer beats this table every time."
+      ],
+      "bullets": [
+        "<b>Will and codicils.</b> The court: original. Banks and brokerages: rarely asked; a copy showing probate was opened usually suffices. Insurers: rarely asked.",
+        "<b>Death certificate.</b> The court: certified copy, in many courts. Banks and brokerages: certified copy, usually kept. Insurers: certified copy, often the version with cause of death for a claim.",
+        "<b>Letters testamentary or administration.</b> The court: issued by the court; get several certified copies. Banks and brokerages: certified copy, sometimes only if recently certified. Insurers: certified copy or a copy, varies by insurer.",
+        "<b>Inventory and appraisals.</b> The court: filed as part of the case. Banks and brokerages: statements behind the inventory, on request. Insurers: appraisals for insured property, on request.",
+        "<b>Creditor notice records.</b> The court: proof of publication or mailing, filed or kept for the case. Banks and brokerages: not usually asked. Insurers: not usually asked.",
+        "<b>Tax documents.</b> The court: not usually filed with the probate court. Banks and brokerages: the estate EIN, to open the estate account. Insurers: not usually asked."
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "Two mailing rules protect the whole system. Never mail the only original of anything without a trackable method and a scan kept back. And when an institution keeps a certified copy, note it in the log the same day, so the count of copies you still hold is always true."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where originals usually live, and what to do when one is missing",
+      "paragraphs": [
+        "Most estate documents hide in a small number of places. Work the list before concluding anything is lost:"
+      ],
+      "bullets": [
+        "A home safe, a locked drawer, or a fireproof box",
+        "A safe deposit box. Ask the bank what it needs to allow access, because the rules vary by state and by whose names are on the box.",
+        "The attorney who drafted the will or handled the person's affairs",
+        "A file of important papers at home: deeds, titles, insurance policies, and past tax returns tend to live together",
+        "The county recorder or clerk, for recorded copies of deeds",
+        "The vital records office of the state where the death occurred, for more certified death certificates",
+        "A spouse, an adult child, or the person named as executor, who may hold copies without realising what they have"
+      ],
+      "parts": [
+        {
+          "paragraphs": [
+            "When a document truly cannot be found, the response is to document the search and disclose the gap early. Write down where you looked and whom you asked. Tell the court or the estate attorney what is missing and what you did to find it. A missing original will, a title that never surfaces, an account with no statements: each has a process in most states, and none of those processes starts well with the gap being discovered late by someone else.",
+            "What you should not do is reconstruct, substitute, or quietly work around a missing document. A recreated signature page, a copy presented as an original, a value with no source: these turn a paperwork problem into a credibility problem, and credibility is the executor's whole stock in trade."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How to keep the paper straight",
+      "paragraphs": [
+        "This checklist can produce hundreds of pages across a year. Three habits keep them usable.",
+        "<b>One file, in the checklist's order.</b> Keep the estate's documents in the order of this guide: will, death certificates, court papers, inventory and appraisals, creditor records, tax documents. When anyone asks for a document, you should be opening one file, not searching a house.",
+        "<b>One log for documents sent.</b> Every certified death certificate, every set of letters, every claim form that leaves your hands gets a line: the document, the institution, the date, how it was sent, and what came back. The log is how you answer \"did you send that\" in month nine.",
+        "<b>One rule for new paper.</b> Everything that arrives about the estate goes into the file the day it arrives, or it gets a dated note saying where it is. Paper that sits in a kitchen pile for a month is how deadlines and claims get missed.",
+        "The <a href=\"/guides/topics/estate-settlement\">Estate Settlement topic hub</a> collects the rest of Quietkeep's guides on this work, including the timelines and the account-by-account guide this checklist sits beside."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does every estate have to go through probate?",
+      "a": "No. Assets with named beneficiaries, jointly owned assets, and assets held in a trust often pass outside probate, and many states offer shorter processes for small estates. An estate made mostly of assets in the person's name alone usually cannot avoid it. Which case you are in is a state-law question, and it decides which documents on this checklist you need at all. Ask the court clerk or an estate attorney in the state where the person lived before assuming either answer."
+    },
+    {
+      "q": "What if I can only find a copy of the will, not the original?",
+      "a": "Tell the court or the estate attorney exactly that, early. Courts generally work from the original will, and a missing original raises a question the court has to settle about whether the will was lost or revoked. The answer and the process are state-specific. Keep the copy safe, do not alter it, write down where you have looked for the original, and let the court tell you what it will accept."
+    },
+    {
+      "q": "Will a bank accept a photocopy of the death certificate?",
+      "a": "Usually not for closing, transferring, or releasing an account. USAGov lists closing or transferring bank accounts and credit cards, and claiming life insurance or a pension, as tasks that need a certified copy. A photocopy may be enough for simple jobs, such as cancelling a subscription. Ask the bank which form it needs before you send anything, and assume it will keep a certified copy once you send one."
+    },
+    {
+      "q": "How many copies of the letters testamentary should I get?",
+      "a": "Get several certified copies when the court issues them. Banks, brokerages, insurers, and agencies each want to see the letters, some keep a copy, and some only accept a copy the clerk certified recently. Asking the clerk for extras at the time costs little. Going back for one fresh copy at a time, for a year, costs real time."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Agencies to notify when someone dies",
+      "publisher": "USAGov",
+      "url": "https://www.usa.gov/report-a-death"
+    },
+    {
+      "label": "How to get a certified copy of a death certificate",
+      "publisher": "USAGov",
+      "url": "https://www.usa.gov/death-certificate"
+    },
+    {
+      "label": "Responsibilities of an estate administrator",
+      "publisher": "Internal Revenue Service",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/deceased-taxpayers-understanding-the-general-duties-as-an-estate-administrator"
+    },
+    {
+      "label": "Formal Probate",
+      "publisher": "Alaska Court System",
+      "url": "http://courts.alaska.gov/shc/probate/formal.htm"
+    }
+  ],
+  "productSlug": "estate-settlement-companion",
+  "productPitch": "The Estate Settlement Companion holds this paperwork in one private file: 47 guided tasks across four phases, registers for assets, debts, and expenses that keep running totals, the key people and contacts for every institution you will call more than once, and a one-click printable summary for the attorney. It runs entirely on your own device, offline, with no account and no subscription, so the record of the estate lives with you and nowhere else."
+}
