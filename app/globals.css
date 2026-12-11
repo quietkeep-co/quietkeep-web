@@ -51,3 +51,73 @@
     @apply pl-[22px];
   }
 }
+
+/* Print: paper copies are a real use case for checklists and guides, so a
+   printed page should be the content only — no site chrome, no signup
+   blocks, no buttons — in black on white. Screen rendering is untouched:
+   every rule below lives inside this @media print block. */
+@media print {
+  /* Site chrome and action elements */
+  .sticky,
+  nav,
+  footer,
+  #updates,
+  .btn {
+    display: none !important;
+  }
+
+  /* Black on white, backgrounds off */
+  html,
+  body {
+    background: #fff !important;
+  }
+  body {
+    color: #000 !important;
+    font-size: 12pt;
+    line-height: 1.5;
+  }
+  * {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    /* Scroll-reveal wrappers start at opacity 0 until scrolled into view;
+       force everything visible so unviewed sections still print. */
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* Links print as plain text, no URL farm */
+  a {
+    color: #000 !important;
+    text-decoration: none !important;
+  }
+
+  /* Use the full page width instead of the screen column */
+  .wrap {
+    max-width: none !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  img {
+    max-width: 100% !important;
+  }
+
+  /* Guide sections start on a fresh page; the first one follows the intro */
+  article h2 {
+    break-before: page;
+    break-after: avoid;
+  }
+  article section:first-of-type h2 {
+    break-before: avoid;
+  }
+  li,
+  p {
+    break-inside: avoid;
+  }
+
+  @page {
+    margin: 2cm;
+  }
+}
