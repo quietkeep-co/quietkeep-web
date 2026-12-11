@@ -104,5 +104,36 @@ export async function POST(request: Request) {
     return fail(502, "The signup did not go through. Email us instead.");
   }
 
+  // Fire the event the "QuietKeep Welcome" automation listens for.
+  // Resend's automation builder offers no "contact joined the list"
+  // trigger, so the automation (built 2026-12-10, left inactive for
+  // the owner's review) starts on a custom event named
+  // "contact.created" with an "email" event property. The contact is
+  // already saved at this point, so an event failure is logged but
+  // does not fail the signup. The idempotency key keeps a retried
+  // submit from starting the sequence twice.
+  try {
+    const eventResponse = await fetch("https://api.resend.com/events/send", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        "Content-Type": "application/json",
+        "Idempotency-Key": `signup/${email}`,
+      },
+      body: JSON.stringify({
+        event: "contact.created",
+        email,
+        payload: { email },
+      }),
+    });
+    if (!eventResponse.ok) {
+      console.error(
+        `Resend event send failed for a new signup: ${eventResponse.status}`
+      );
+    }
+  } catch {
+    console.error("Resend event send failed for a new signup: network error");
+  }
+
   return NextResponse.json({ ok: true });
 }
